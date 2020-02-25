@@ -9,5 +9,5 @@ Adds 2 items to the game:
 
 ![Crafting](https://raw.githubusercontent.com/cech12/CeramicBucket/master/material/crafting.png)
 
-The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and fishes.
+The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
 The only difference is if the bucket contains lava, it melts as soon as you empty it. (configurable)
