@@ -29,3 +29,5 @@ The behaviour of the cermamic variant of the milk buckets is maybe interesting f
 * All milk fluids are supported if they have the **fluid tag "forge:milk"**
 * In onItemUseFinish method the **curePotionEffects** is called **with a vanilla milk bucket** to support all vanilla effects and all mod effects which are using the vanilla milk bucket for curing
 * In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
+
+If a mod enables to milk other mobs than a cow, then it can be supported with some code changes. Example: https://github.com/cech12/CeramicBucket/issues/10
