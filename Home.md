@@ -10,7 +10,7 @@ Adds 2 items to the game:
 ![Crafting](https://raw.githubusercontent.com/cech12/CeramicBucket/master/material/crafting.png)
 
 The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
-The only difference is, if the bucket contains hot fluids (like lava) with a temperature 1000 (configurable) or higher, it melts as soon as you empty it.
+The only difference is, if the bucket contains hot fluids like lava with a temperature of 1000 (configurable) or more, it melts as soon as you empty it.
 
 All fluids of following mods are official supported:
 * [Industrial Foregoing (1.14.4-2.1.2-582ea8b & 1.15.2-2.2.1-f27c515)](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)
