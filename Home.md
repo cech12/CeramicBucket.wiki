@@ -23,4 +23,9 @@ All fluids of following mods are official supported:
 * [The Midnight (1.14 & 1.15)](https://www.curseforge.com/minecraft/mc-mods/the-midnight)
 * [Ultimate Car (1.14 & 1.15)](https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod)
 
-All milk fluids are supported if they have the fluid tag "forge:milk" or are listed above.
+### Milk
+
+The behaviour of the cermamic variant of the milk buckets is maybe interesting for mod developers:
+* All milk fluids are supported if they have the **fluid tag "forge:milk"**
+* In onItemUseFinish method the **curePotionEffects** is called **with a vanilla milk bucket** to support all vanilla effects and all mod effects which are using the vanilla milk bucket for curing
+* In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
