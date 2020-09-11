@@ -1,5 +1,4 @@
-This is a **Minecraft Forge** mod for version 1.16.1 and adds a **Ceramic Bucket** to the game.
-The versions 1.14.4, 1.15.1, 1.15.2 are also supported with some missing features.
+This is a **Minecraft Forge** mod for version 1.14.4, 1.15.1, 1.15.2, 1.16.1, 1.16.2, 1.16.3 and adds a **Ceramic Bucket** to the game.
 
 ![All Buckets](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/all_buckets.png)
 
@@ -13,9 +12,9 @@ Adds 2 items to the game:
 The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
 The only difference is, if the bucket contains hot fluids like lava with a temperature of 1000 (configurable) or higher, it melts as soon as you empty it.
 
-**All mod fluids and gases are supported** since mod version 2.0.0 (Minecraft 1.16).
+**All mod fluids and gases are supported** since mod version 2.0.0).
 
-For earlier versions all fluids of following mods are **officially** supported:
+For earlier versions all fluids of following mods were **officially** supported:
 * [Industrial Foregoing (1.14.4-2.1.2-582ea8b & 1.15.2-2.2.1-f27c515)](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)
 * [Mekanism (1.15) (9.9.11.403) (alpha)](https://www.curseforge.com/minecraft/mc-mods/mekanism)
 * [Mekanism Generators (1.15.2-9.9.16.408) (alpha)](https://www.curseforge.com/minecraft/mc-mods/mekanism-generators)
