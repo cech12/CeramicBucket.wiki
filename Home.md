@@ -14,7 +14,18 @@ The only difference is, if the bucket contains hot fluids like lava with a tempe
 
 **All mod fluids and gases are supported** since mod version 2.0.0.
 
-For earlier versions all fluids of following mods were **officially** supported:
+### Milk
+
+The behaviour of the cermamic variant of the milk buckets is maybe interesting for mod developers:
+* All milk fluids are supported if they have the **fluid tag "forge:milk"**
+* In onItemUseFinish method the **curePotionEffects** is called **with a vanilla milk bucket** to support all vanilla effects and all mod effects which are using the vanilla milk bucket for curing
+* In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
+
+When another mod enables to milk other mobs than a cow, it can be supported with some code changes. Example: https://github.com/cech12/CeramicBucket/issues/10
+
+### Versions before 2.0.0
+
+For earlier versions all fluids of following mods were officially supported:
 * [Industrial Foregoing (1.14.4-2.1.2-582ea8b & 1.15.2-2.2.1-f27c515)](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing)
 * [Mekanism (1.15) (9.9.11.403) (alpha)](https://www.curseforge.com/minecraft/mc-mods/mekanism)
 * [Mekanism Generators (1.15.2-9.9.16.408) (alpha)](https://www.curseforge.com/minecraft/mc-mods/mekanism-generators)
@@ -24,12 +35,3 @@ For earlier versions all fluids of following mods were **officially** supported:
 * [Silent's Mechanisms (1.15.2-0.7.0+50 & 1.14.4-0.6.13+49) (beta)](https://www.curseforge.com/minecraft/mc-mods/silents-mechanisms)
 * [The Midnight (1.14 & 1.15)](https://www.curseforge.com/minecraft/mc-mods/the-midnight)
 * [Ultimate Car (1.14 & 1.15)](https://www.curseforge.com/minecraft/mc-mods/ultimate-car-mod)
-
-### Milk
-
-The behaviour of the cermamic variant of the milk buckets is maybe interesting for mod developers:
-* All milk fluids are supported if they have the **fluid tag "forge:milk"**
-* In onItemUseFinish method the **curePotionEffects** is called **with a vanilla milk bucket** to support all vanilla effects and all mod effects which are using the vanilla milk bucket for curing
-* In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
-
-When another mod enables to milk other mobs than a cow, it can be supported with some code changes. Example: https://github.com/cech12/CeramicBucket/issues/10
