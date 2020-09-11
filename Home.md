@@ -1,5 +1,7 @@
 This is a **Minecraft Forge** mod for version 1.14.4, 1.15.1, 1.15.2, 1.16.1, 1.16.2, 1.16.3 and adds a **Ceramic Bucket** to the game.
 
+**All mod fluids and gases are supported** since mod version 2.0.0.
+
 ![All Buckets](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/all_buckets.png)
 
 Adds 2 items to the game:
@@ -11,8 +13,6 @@ Adds 2 items to the game:
 
 The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
 The only difference is, if the bucket contains hot fluids like lava with a temperature of 1000 (configurable) or higher, it melts as soon as you empty it.
-
-**All mod fluids and gases are supported** since mod version 2.0.0.
 
 ### Milk
 
