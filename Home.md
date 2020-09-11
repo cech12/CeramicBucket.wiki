@@ -16,7 +16,8 @@ The only difference is, if the bucket contains hot fluids like lava with a tempe
 
 ### Since 2.0.0
 
-**All mod fluids and gases are supported** since mod version 2.0.0.
+* **All mod fluids and gases are supported**
+* flipped buckets are also supported for all fluids and gases where the density is lower than 0
 
 ### Before 2.0.0
 
