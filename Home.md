@@ -1,4 +1,4 @@
-This is a **Minecraft Forge** mod for version 1.14.4, 1.15.1, 1.15.2, 1.16.1, 1.16.2, 1.16.3 and adds a **Ceramic Bucket** to the game.
+This is a **Minecraft Forge** mod for version 1.14.4, 1.15.2, 1.16.1, 1.16.2, 1.16.3 and adds a **Ceramic Bucket** to the game.
 
 ![All Buckets](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/all_buckets.png)
 
