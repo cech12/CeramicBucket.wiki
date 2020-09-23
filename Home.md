@@ -34,7 +34,7 @@ All fluids of following mods were officially supported:
 
 ## Milk
 
-The behaviour of the cermamic variant of the milk buckets is maybe interesting for mod developers:
+The behaviour of the ceramic variant of the milk buckets is maybe interesting for mod developers:
 * All milk fluids are supported if they have the **fluid tag "forge:milk"**
 * In onItemUseFinish method the **curePotionEffects** is called **with a vanilla milk bucket** to support all vanilla effects and all mod effects which are using the vanilla milk bucket for curing
 * In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
