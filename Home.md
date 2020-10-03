@@ -45,7 +45,7 @@ When another mod enables to milk other mobs than a cow, it can be supported with
 
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
 
-One way is via the FilledCeramicBucketIngredient class:
+You can add the filled ceramic bucket with a set fluid as ingredient of a recipe:
 ```
 {
   "type": "minecraft:crafting_shapeless",
@@ -62,7 +62,7 @@ One way is via the FilledCeramicBucketIngredient class:
 ```
 Important is the type `ceramicbucket:filled_ceramic_bucket`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava.
 
-You can also add a recipe for common fluid containers like this:
+You can also add a fluid container with a set fluid and amount as ingredient of a recipe:
 ```
 {
   "type": "minecraft:crafting_shapeless",
