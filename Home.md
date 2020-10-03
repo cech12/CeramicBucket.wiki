@@ -79,4 +79,4 @@ You can also add a recipe for common fluid containers like this:
   }
 }
 ```
-Important is the type `ceramicbucket:fluid`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava. For buckets the amount should be 1000. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **Important to know is, that the container is completely emptied by Minecrafts crafting process.**
+Important is the type `ceramicbucket:fluid`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava. For buckets the amount should be 1000 or lower. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **Important to know is, that the container is completely emptied by Minecrafts crafting process.**
