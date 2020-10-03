@@ -40,3 +40,43 @@ The behaviour of the ceramic variant of the milk buckets is maybe interesting fo
 * In onItemUseFinish method **CONSUME_ITEM trigger** is called **with a vanilla milk bucket** to support advancements that are triggered with vanilla milk bucket using
 
 When another mod enables to milk other mobs than a cow, it can be supported with some code changes. Example: https://github.com/cech12/CeramicBucket/issues/10
+
+## Usage in Datapack recipes
+
+Since 2.1.0 the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
+
+One way is via the FilledCeramicBucketIngredient class:
+```
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "ceramicbucket:filled_ceramic_bucket",
+      "tag": "forge:lava"
+    }
+  ],
+  "result": {
+    "item": "minecraft:grass"
+  }
+}
+```
+Important is the type `ceramicbucket:filled_ceramic_bucket`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava.
+
+You can also add a recipe for common fluid containers like this:
+```
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "ceramicbucket:fluid",
+      "tag": "forge:water",
+      "amount": 1000,
+      "exact": true
+    }
+  ],
+  "result": {
+    "item": "minecraft:grass"
+  }
+}
+```
+Important is the type `ceramicbucket:fluid`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava. For buckets the amount should be 1000. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **Important to know is, that the container is completely emptied by Minecrafts crafting process.**
