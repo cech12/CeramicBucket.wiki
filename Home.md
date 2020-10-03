@@ -43,7 +43,7 @@ When another mod enables to milk other mobs than a cow, it can be supported with
 
 ## Usage in Datapack recipes
 
-Since 2.1.0 the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
+**Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
 
 One way is via the FilledCeramicBucketIngredient class:
 ```
