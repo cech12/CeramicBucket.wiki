@@ -41,6 +41,22 @@ The behaviour of the ceramic variant of the milk buckets is maybe interesting fo
 
 When another mod enables to milk other mobs than a cow, it can be supported with some code changes. Example: https://github.com/cech12/CeramicBucket/issues/10
 
+## Fish Buckets
+
+### Since 2.2.0
+
+The vanilla fish entities **Salmon**, **Cod**, **Pufferfish** and **Tropical Fish** are supported.
+
+Next to them also all entities of the following mods are supported:
+
+* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) (1.14.4-2.0.7) (1.15.2-2.0.21) (1.16.3-2.1.1)
+* [Combustive Fishing](https://www.curseforge.com/minecraft/mc-mods/combustive-fishing) (1.14.4-2.0-beta5) (1.15.2-2.0) (1.16.3-4.0.0.1)
+* [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) (1.14.4-v1.4.10) (1.15.2-v1.7.1) (1.16.1-v2.0.1)
+
+### Before 2.2.0
+
+Only the vanilla fish entities Salmon, Cod, Pufferfish and Tropical Fish were supported.
+
 ## Usage in Datapack recipes
 
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
@@ -52,7 +68,7 @@ You can add the filled ceramic bucket with a set fluid as ingredient of a recipe
   "ingredients": [
     {
       "type": "ceramicbucket:filled_ceramic_bucket",
-      "tag": "forge:lava"
+      "tag": "minecraft:lava"
     }
   ],
   "result": {
@@ -60,7 +76,7 @@ You can add the filled ceramic bucket with a set fluid as ingredient of a recipe
   }
 }
 ```
-Important is the type `ceramicbucket:filled_ceramic_bucket`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava.
+It is important that the type is `ceramicbucket:filled_ceramic_bucket`. The tag must be a defined fluid tag.
 
 You can also add a fluid container with a set fluid and amount as ingredient of a recipe:
 ```
@@ -69,7 +85,7 @@ You can also add a fluid container with a set fluid and amount as ingredient of 
   "ingredients": [
     {
       "type": "ceramicbucket:fluid",
-      "tag": "forge:water",
+      "tag": "minecraft:water",
       "amount": 1000,
       "exact": true
     }
@@ -79,4 +95,4 @@ You can also add a fluid container with a set fluid and amount as ingredient of 
   }
 }
 ```
-Important is the type `ceramicbucket:fluid`. The tag must be a defined fluid tag. This mod contains already fluid tags for water and lava. For buckets the amount should be 1000 or lower. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **Important to know is, that the container is completely emptied by Minecrafts crafting process.**
+It is importent that the type is `ceramicbucket:fluid`. The tag must be a defined fluid tag. For buckets the amount should be 1000 or lower. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **It is important to know, that the container is completely emptied by Minecrafts crafting process.**
