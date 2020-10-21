@@ -95,4 +95,4 @@ You can also add a fluid container with a set fluid and amount as ingredient of 
   }
 }
 ```
-It is importent that the `type` is `ceramicbucket:fluid`. The `tag` must be a defined fluid tag. For buckets the `amount` should be 1000 or lower. The value `exact` means that the defined fluid contatiner must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **It is important to know, that the container is completely emptied by Minecrafts crafting process.**
+It is importent that the `type` is `ceramicbucket:fluid`. The `tag` must be a defined fluid tag. For buckets the `amount` should be 1000 or lower. The value `exact` means that the defined fluid container must contain exactly the set amount. If `exact` is not set or false, the fluid contatiner can also contain more of the fluid. **It is important to know, that the container is completely emptied by Minecrafts crafting process.**
