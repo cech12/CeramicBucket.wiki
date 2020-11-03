@@ -58,6 +58,38 @@ Next to them all entities of the following mods are also supported:
 
 Only the vanilla fish entities Salmon, Cod, Pufferfish and Tropical Fish were supported.
 
+## Configuration
+
+This server config file lies in serverconfig directory of each savegame. (since 2.3.0)
+
+### ceramicBucketBreakTemperature
+
+Minimum temperature of fluid at which the Ceramic Bucket breaks when emptied.
+* 1000 - each fluid with a temperature of 1000 or higher breaks the ceramic bucket (**default**)
+* -1 - means that bucket never breaks caused by high fluid temperature
+* Reference value: Lava has a temperature of 1300
+
+### milkingEnabled
+
+Whether or not milking entities (Cow) with a Ceramic Bucket should be enabled.
+* true - milking is enabled (**default**)
+* false - milking is disabled
+
+### fishObtainingEnabled
+
+Whether or not obtaining fish with a Ceramic Bucket should be enabled. This includes all entities that can be obtained with a ceramic bucket. (see Fish Buckets section)
+* true - obtaining is enabled (**default**)
+* false - obtaining is disabled
+
+### infinityEnchantmentEnabled
+
+Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplying fluid like water should be enabled.
+* true - enchantment is enabled 
+* false - enchantment is disabled (**default**)
+
+All fluids that are supported if they extend the `FlowingFluid` class and their `canSourcesMultiply` method returns `true`.
+If a ceramic bucket filled with such a fluid is enchanted with Infinity, it never gets empty.
+
 ## Usage in Datapack recipes
 
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
