@@ -87,7 +87,7 @@ Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplyin
 * true - enchantment is enabled 
 * false - enchantment is disabled (**default**)
 
-All fluids that are supported if they extend the `FlowingFluid` class and their `canSourcesMultiply` method returns `true`.
+All fluids are supported if they extend the `FlowingFluid` class and their `canSourcesMultiply` method returns `true`.
 If a ceramic bucket filled with such a fluid is enchanted with Infinity, it never gets empty.
 
 ## Usage in Datapack recipes
