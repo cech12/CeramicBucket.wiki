@@ -87,8 +87,18 @@ Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplyin
 * true - enchantment is enabled 
 * false - enchantment is disabled (**default**)
 
-All fluids are supported if they extend the `FlowingFluid` class and their `canSourcesMultiply` method returns `true`.
-If a ceramic bucket filled with such a fluid is enchanted with Infinity, it never gets empty.
+All fluids that are defined in `infinityEnchantmentFluids` enable a Ceramic Bucket to be enchantable with Infinity.
+If a ceramic bucket filled with such a fluid is enchanted with Infinity, **it never gets empty**.
+
+### infinityEnchantmentFluids
+This config value is a comma seperated list of fluid ids. If a ceramic bucket contains one of these fluids, it can be enchanted with Infinity.
+
+Examples:
+* `""` - No filled Ceramic Bucket can be enchanted with Infinity. (a better way to this: disable `infinityEnchantmentEnabled`)
+* `"water"` - Only a Ceramic Bucket filled with vanilla water can be enchanted with Infinity. (**default value**)
+* `"water,lava,othermod:other_fluid"` - A Ceramic Bucket filled with vanilla water, lava or the `other_fluid` fluid of the `othermod` mod can be enchanted with Infinity.
+
+Has only an effect if `infinityEnchantmentEnabled` is enabled.
 
 ## Usage in Datapack recipes
 
