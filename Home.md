@@ -12,6 +12,14 @@ Adds 2 items to the game:
 The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
 The only difference is, if the bucket contains hot fluids like lava with a temperature of 1000 (configurable) or higher, it melts as soon as you empty it.
 
+## Coloring
+
+Since 2.5.0 all Ceramic Bucket variants can be dyed like [Leather Armor](https://minecraft.gamepedia.com/Dye#Dyeing_armor).
+
+![Crafting](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/coloring.png)
+
+Removing the color is not possible for now, because Cauldron interaction is used to get the contained fluid. If you have ideas to handle this, let me know. :)
+
 ## Mod fluids
 
 ### Since 2.0.0
