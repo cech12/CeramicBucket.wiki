@@ -9,7 +9,7 @@ Adds 2 items to the game:
 
 ![Crafting](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/crafting.png)
 
-The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes**.
+The **Ceramic Bucket** acts like a normal bucket and can contain **water**, **lava**, **milk** and **fishes** as well as **all mod fluids** and some **mod entities**.
 The only difference is, if the bucket contains hot fluids like lava with a temperature of 1000 (configurable) or higher, it melts as soon as you empty it.
 
 ## Coloring
