@@ -58,6 +58,41 @@ Next to them all entities of the following mods are also supported:
 
 Only the vanilla fish entities Salmon, Cod, Pufferfish and Tropical Fish were supported.
 
+## Fluid Tags
+
+This mod contains fluid tags for some functionality configuration.
+
+### ceramic_cracking
+
+The fluid tag **ceramicbucket:ceramic_cracking** (added in 2.4.0) contains all fluids that crack the ceramic bucket. This results in a one time usage of the bucket if one of the listed fluids is filled into it. This tag exists next to the configuration **ceramicBucketBreakTemperature** and can be used as whitelist to define fluids unrelated to their temperature.
+
+The tag is empty per default:
+
+```
+{
+  "replace": false,
+  "_comment" : "All listed fluids are breaking an ceramic bucket unrelated to the ceramicBucketBreakTemperature config.",
+  "values": [
+  ]
+}
+```
+
+### infinity_enchantable
+
+The fluid tag **ceramicbucket:infinity_enchantable** (added in 2.4.0) contains all fluids that enable a Ceramic Bucket to be enchantable with Infinity. This feature can be enabled with the config value **infinityEnchantmentEnabled** (default: disabled).
+
+The tag contains water per default:
+
+```
+{
+  "replace": false,
+  "_comment" : "This tag has only an effect if infinityEnchantmentEnabled config is enabled.",
+  "values": [
+    "minecraft:water"
+  ]
+}
+```
+
 ## Configuration
 
 This server config file lies in serverconfig directory of each savegame. (since 2.3.0)
@@ -90,7 +125,7 @@ Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplyin
 All fluids that are defined in `infinityEnchantmentFluids` enable a Ceramic Bucket to be enchantable with Infinity.
 If a ceramic bucket filled with such a fluid is enchanted with Infinity, **it never gets empty**.
 
-### infinityEnchantmentFluids
+### infinityEnchantmentFluids (removed in 2.4.0)
 This config value is a comma seperated list of fluid ids. If a ceramic bucket contains one of these fluids, it can be enchanted with Infinity.
 
 Examples:
@@ -99,6 +134,8 @@ Examples:
 * `"water,lava,othermod:other_fluid"` - A Ceramic Bucket filled with vanilla water, lava or the `other_fluid` fluid of the `othermod` mod can be enchanted with Infinity.
 
 Has only an effect if `infinityEnchantmentEnabled` is enabled.
+
+**This config value was removed in 2.4.0. Please use the corresponding tag ceramicbucket:infinity_enchantable!**
 
 ## Usage in Datapack recipes
 
