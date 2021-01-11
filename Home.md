@@ -57,9 +57,12 @@ The vanilla fish entities **Salmon**, **Cod**, **Pufferfish** and **Tropical Fis
 
 Next to them all entities of the following mods are also supported:
 
+* [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) (1.16 1.4.0) **Since version 2.5.4**
 * [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) (1.14.4-2.0.7) (1.15.2-2.0.21) (1.16.3-2.1.1)
 * [Axolotl](https://www.curseforge.com/minecraft/mc-mods/axolotl-and-axolotl-in-a-bucket) (V5 1.14.4) (V5 1.15.2) (V? 1.16.?) **Since version 2.2.1**
 * [Combustive Fishing](https://www.curseforge.com/minecraft/mc-mods/combustive-fishing) (1.14.4-2.0-beta5) (1.15.2-2.0) (1.16.3-4.0.0.1)
+* [Environmental](https://www.curseforge.com/minecraft/mc-mods/environmental) (1.16.4-1.0.0) **Since version 2.5.4**
+* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden) (1.16 0.4.2) **Since version 2.5.4**
 * [Upgrade Aquatic](https://www.curseforge.com/minecraft/mc-mods/upgrade-aquatic) (1.14.4-v1.4.10) (1.15.2-v1.7.1) (1.16.1-v2.0.1)
 
 ### Before 2.2.0
