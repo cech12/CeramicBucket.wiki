@@ -151,6 +151,12 @@ Has only an effect if `infinityEnchantmentEnabled` is enabled.
 
 ## Usage in Datapack recipes
 
+### Minecraft 1.18 and later
+
+Datapack recipes should be generated using the [BucketLib guide](https://github.com/cech12/BucketLib/wiki/Datapack-Recipes)
+
+Minecraft 1.16 and below
+
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
 
 You can add the filled ceramic bucket with a set fluid as ingredient of a recipe:
