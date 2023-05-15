@@ -1,4 +1,4 @@
-This is a **Minecraft Forge** mod for version 1.14.4, 1.15.2, 1.16.2, 1.16.3, 1.16.4 and adds a **Ceramic Bucket** to the game.
+This is a **Minecraft Forge** mod that adds a **Ceramic Bucket** to the game.
 
 ![All Buckets](https://raw.githubusercontent.com/cech12/CeramicBucket/1.16/material/all_buckets.png)
 
@@ -155,7 +155,7 @@ Has only an effect if `infinityEnchantmentEnabled` is enabled.
 
 Datapack recipes should be generated using the [BucketLib guide](https://github.com/cech12/BucketLib/wiki/Datapack-Recipes)
 
-Minecraft 1.16 and below
+### Minecraft 1.16 and below
 
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
 
