@@ -116,30 +116,30 @@ The tag contains water per default:
 }
 ```
 
-## Configuration
+# Configuration
 
 This server config file lies in serverconfig directory of each savegame. (since 2.3.0)
 
-### ceramicBucketBreakTemperature
+## ceramicBucketBreakTemperature
 
 Minimum temperature of fluid at which the Ceramic Bucket breaks when emptied.
 * 1000 - each fluid with a temperature of 1000 or higher breaks the ceramic bucket (**default**)
 * -1 - means that bucket never breaks caused by high fluid temperature
 * Reference value: Lava has a temperature of 1300
 
-### milkingEnabled
+## milkingEnabled
 
 Whether or not milking entities (Cow) with a Ceramic Bucket should be enabled.
 * true - milking is enabled (**default**)
 * false - milking is disabled
 
-### fishObtainingEnabled
+## fishObtainingEnabled
 
 Whether or not obtaining fish with a Ceramic Bucket should be enabled. This includes all entities that can be obtained with a ceramic bucket. (see Fish Buckets section)
 * true - obtaining is enabled (**default**)
 * false - obtaining is disabled
 
-### infinityEnchantmentEnabled
+## infinityEnchantmentEnabled
 
 Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplying fluid like water should be enabled.
 * true - enchantment is enabled 
@@ -148,7 +148,7 @@ Whether or not Infinity enchantment for Ceramic Buckets filled with a multiplyin
 All fluids that are defined in `infinityEnchantmentFluids` enable a Ceramic Bucket to be enchantable with Infinity.
 If a ceramic bucket filled with such a fluid is enchanted with Infinity, **it never gets empty**.
 
-### infinityEnchantmentFluids (removed in 2.4.0)
+## infinityEnchantmentFluids (removed in 2.4.0)
 This config value is a comma seperated list of fluid ids. If a ceramic bucket contains one of these fluids, it can be enchanted with Infinity.
 
 Examples:
@@ -160,13 +160,13 @@ Has only an effect if `infinityEnchantmentEnabled` is enabled.
 
 **This config value was removed in 2.4.0. Please use the corresponding tag ceramicbucket:infinity_enchantable!**
 
-## Usage in Datapack recipes
+# Usage in Datapack recipes
 
-### Minecraft 1.18 and later
+## Minecraft 1.18 and later
 
 Datapack recipes should be generated using the [BucketLib guide](https://github.com/cech12/BucketLib/wiki/Datapack-Recipes)
 
-### Minecraft 1.16 and below
+## Minecraft 1.16 and below
 
 **Since 2.1.0** the filled Ceramic Bucket can be used as ingredient in data pack recipes. There are two different ways to do so:
 
